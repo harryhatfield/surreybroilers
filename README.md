@@ -31,7 +31,8 @@ No build step. Plain HTML and CSS, with one Google Fonts stylesheet (Roboto Slab
 - [ ] Add collection dates once Hampton Estate Beef Days for 2027 are set
 - [ ] Update the vending machine card when it's approved
 - [ ] Reset the logo wordmark in the original Berkshire Broilers font
-- [ ] Add a favicon (use `brand/surrey-broilers-mark.svg`) and Open Graph image
+- [x] Add a favicon
+- [ ] Add an Open Graph image
 - [ ] Add privacy policy and terms pages, as on berkshirebroilers.co.uk
 
 ## Deploy
